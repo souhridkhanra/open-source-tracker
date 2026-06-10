@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Open Source Tracker</title>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🚀 Open Source Tracker</h1>
+
+    <!-- SEARCH -->
+    <div class="search-box">
+        <input type="text" id="username" placeholder="Enter GitHub username">
+        <button onclick="searchUser()">Search</button>
+    </div>
+
+    <!-- DASHBOARD GRID -->
+    <div class="grid">
+
+        <!-- LEFT SIDE -->
+        <div class="left">
+
+    <!-- PROFILE -->
+    <div id="profile" class="card"></div>
+
+    <!-- 🏆 SCORE CARD (STATIC SLOT) -->
+    <div id="scoreBox" class="card score-card">
+        <h2>🏆 Open Source Score</h2>
+        <div class="score-value">--</div>
+        <div class="score-level">Search a user</div>
+    </div>
+
+    <!-- REPOS -->
+    <div id="repos" class="card"></div>
+
+    <!-- ANALYTICS -->
+    <div class="card">
+        <h2>Analytics</h2>
+        <canvas id="langChart"></canvas>
+        <canvas id="activityChart"></canvas>
+    </div>
+
+</div>
+
+        <!-- RIGHT SIDE -->
+        <div class="right">
+
+            <!-- PRs -->
+            <div id="prs" class="card"></div>
+
+            <!-- ISSUES -->
+            <div id="issues" class="card"></div>
+
+            <!-- HEATMAP -->
+            <div class="card">
+                <h2>Activity Heatmap</h2>
+                <div id="heatmap"></div>
+            </div>
+
+            <!-- LEADERBOARD -->
+            <div class="card">
+                <h2>🏆 Leaderboard</h2>
+                <div id="leaderboard"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>

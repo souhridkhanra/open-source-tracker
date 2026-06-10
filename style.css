@@ -1,0 +1,356 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #0d1117;
+    color: #e6edf3;
+    margin: 0;
+    padding: 0;
+}
+
+/* ---------------- CONTAINER ---------------- */
+.container {
+    width: 85%;
+    margin: auto;
+    padding-top: 25px;
+    text-align: center;
+}
+
+h1 {
+    color: #58a6ff;
+    margin-bottom: 20px;
+}
+
+/* ---------------- SEARCH ---------------- */
+.search-box {
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 10px;
+    width: 260px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+button {
+    padding: 10px 15px;
+    background: #238636;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+button:hover {
+    background: #2ea043;
+}
+
+/* ---------------- GRID LAYOUT ---------------- */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.left, .right {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* ---------------- CARDS ---------------- */
+.card {
+    background: #161b22;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: left;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+h2 {
+    color: #58a6ff;
+    margin-bottom: 10px;
+}
+
+/* ---------------- PROFILE IMAGE ---------------- */
+img {
+    border-radius: 50%;
+}
+
+/* ---------------- REPOS / PR / ISSUES ---------------- */
+.repo {
+    background: #0d1117;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #30363d;
+    transition: 0.2s;
+}
+
+.repo:hover {
+    transform: translateY(-2px);
+    border-color: #58a6ff;
+}
+
+/* ---------------- VIEW LINKS ---------------- */
+a {
+    color: #58a6ff;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ---------------- CHARTS ---------------- */
+canvas {
+    max-width: 100%;
+    margin-top: 10px;
+}
+
+/* ---------------- HEATMAP ---------------- */
+body {
+    font-family: Arial, sans-serif;
+    background: #0d1117;
+    color: #e6edf3;
+    margin: 0;
+    padding: 0;
+}
+
+/* ---------------- CONTAINER ---------------- */
+.container {
+    width: 85%;
+    margin: auto;
+    padding-top: 25px;
+    text-align: center;
+}
+
+h1 {
+    color: #58a6ff;
+    margin-bottom: 20px;
+}
+
+/* ---------------- SEARCH ---------------- */
+.search-box {
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 10px;
+    width: 260px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+button {
+    padding: 10px 15px;
+    background: #238636;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+button:hover {
+    background: #2ea043;
+}
+
+/* ---------------- GRID LAYOUT ---------------- */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.left, .right {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* ---------------- CARDS ---------------- */
+.card {
+    background: #161b22;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: left;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+h2 {
+    color: #58a6ff;
+    margin-bottom: 10px;
+}
+
+/* ---------------- PROFILE IMAGE ---------------- */
+img {
+    border-radius: 50%;
+}
+
+/* ---------------- REPOS / PR / ISSUES ---------------- */
+.repo {
+    background: #0d1117;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #30363d;
+    transition: 0.2s;
+}
+
+.repo:hover {
+    transform: translateY(-2px);
+    border-color: #58a6ff;
+}
+
+/* ---------------- VIEW LINKS ---------------- */
+a {
+    color: #58a6ff;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ---------------- CHARTS ---------------- */
+canvas {
+    max-width: 100%;
+    margin-top: 10px;
+}
+
+/* ---------------- HEATMAP ---------------- */
+#heatmap {
+    display: grid;
+    grid-template-columns: repeat(14, 12px);
+    grid-auto-rows: 12px;
+
+    gap: 4px;
+
+    padding: 10px;
+    min-height: 120px;
+
+    background: #0d1117;
+    border-radius: 10px;
+
+    width: fit-content;
+}
+
+.cell {
+    width: 12px;
+    height: 12px;
+    border-radius: 2px;
+    background: #161b22;
+}
+
+.cell:hover {
+    transform: scale(1.2);
+    background: rgb(151, 178, 203);
+}
+
+.score-card {
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #161b22, #0d1117);
+    border: 1px solid #30363d;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.score-card:hover {
+    transform: scale(1.03);
+    border-color: #58a6ff;
+}
+
+.score-card h2 {
+    margin-bottom: 10px;
+    color: #58a6ff;
+}
+
+.score-value {
+    font-size: 32px;
+    font-weight: bold;
+    color: #2ea043;
+}
+
+.score-level {
+    margin-top: 5px;
+    font-size: 14px;
+    color: #8b949e;
+}
+
+#leaderboard .repo {
+    background: #0d1117;
+    border-left: 3px solid #58a6ff;
+}
+
+#heatmap {
+    display: grid;
+    grid-template-columns: repeat(14, 12px);
+    grid-auto-rows: 12px;
+    gap: 4px;
+
+    margin-top: 10px;
+    padding: 10px;
+
+    background: #0d1117;
+    border-radius: 10px;
+
+    width: fit-content;   /* 🔥 IMPORTANT FIX */
+}
+
+.cell {
+    width: 12px;
+    height: 12px;
+    border-radius: 2px;
+    background: #161b22;
+}
+
+.cell:hover {
+    transform: scale(1.2);
+    transition: 0.2s;
+}
+
+.score-card {
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #161b22, #0d1117);
+    border: 1px solid #30363d;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.score-card:hover {
+    transform: scale(1.03);
+    border-color: #58a6ff;
+}
+
+.score-card h2 {
+    margin-bottom: 10px;
+    color: #58a6ff;
+}
+
+.score-value {
+    font-size: 32px;
+    font-weight: bold;
+    color: #2ea043;
+}
+
+.score-level {
+    margin-top: 5px;
+    font-size: 14px;
+    color: #8b949e;
+}
+
+#leaderboard .repo {
+    background: #0d1117;
+    border-left: 3px solid #58a6ff;
+}
